@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Generated data (commit samples/ explicitly instead)
+*.csv
+*.xlsx
+!samples/*.csv
+!samples/*.xlsx
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
